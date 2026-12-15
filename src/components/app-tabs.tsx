@@ -13,18 +13,26 @@ export default function AppTabs() {
       indicatorColor={colors.backgroundElement}
       labelStyle={{ selected: { color: colors.text } }}>
       <NativeTabs.Trigger name="index">
-        <NativeTabs.Trigger.Label>Home</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Label>Peso</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/home.png')}
-          renderingMode="template"
+          sf="scalemass.fill"
+          md="monitor_weight"
         />
       </NativeTabs.Trigger>
 
-      <NativeTabs.Trigger name="explore">
-        <NativeTabs.Trigger.Label>Explore</NativeTabs.Trigger.Label>
+      <NativeTabs.Trigger name="workouts">
+        <NativeTabs.Trigger.Label>Treinos</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/explore.png')}
-          renderingMode="template"
+          sf="figure.strengthtraining.traditional"
+          md="fitness_center"
+        />
+      </NativeTabs.Trigger>
+
+      <NativeTabs.Trigger name="bmi">
+        <NativeTabs.Trigger.Label>IMC</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon
+          sf="function"
+          md="calculate"
         />
       </NativeTabs.Trigger>
     </NativeTabs>
